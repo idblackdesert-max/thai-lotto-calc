@@ -1,8 +1,22 @@
 {
-  "generatedAt": "2026-11-16T20:36:57.319Z",
+  "generatedAt": "2026-12-02T08:08:36.362Z",
   "source": "glo.or.th",
-  "newestDrawDate": "2026-11-16",
+  "newestDrawDate": "2026-12-01",
   "draws": [
+    {
+      "drawDate": "2026-12-01",
+      "firstPrize": "272375",
+      "front3": [
+        "866",
+        "276"
+      ],
+      "last3": [
+        "792",
+        "417"
+      ],
+      "last2": "83",
+      "source": "https://api.glo.or.th/utility/file/download/be7d95df-c4e7-4d4f-8486-73d014119c89"
+    },
     {
       "drawDate": "2026-11-16",
       "firstPrize": "645654",
@@ -660,20 +674,6 @@
       ],
       "last2": "21",
       "source": "https://api.glo.or.th/utility/file/download/7936f407-af2c-49bc-85da-f6f4e368806f"
-    },
-    {
-      "drawDate": "2024-12-01",
-      "firstPrize": "669843",
-      "front3": [
-        "626",
-        "559"
-      ],
-      "last3": [
-        "098",
-        "654"
-      ],
-      "last2": "61",
-      "source": "https://api.glo.or.th/utility/file/download/a89340ea-2ec9-4bdb-8279-a5daed0d4060"
     }
   ]
 }
